@@ -6,3 +6,8 @@
 
 ### Jan 18:   
 * To do: Read about 20 amino acids! !   
+***
+   > Thoughts in mind:   
+   > * For the introduction part in thesis:   
+   >   1. Don't start from others' structure. Build your own structure and look into others' for any missing points.   
+   >   2. 
