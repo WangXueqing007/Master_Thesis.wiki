@@ -4,4 +4,5 @@
 * To do: Background knowledge about insecticides and pLGICs! And learn to use Endnote! !     
 > Problem: Spent a lot of time on the switching among directories! Can this be solved?   
 
-### Jan 18: 
+### Jan 18:   
+* To do: Read about 20 amino acids! !   
