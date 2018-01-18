@@ -1,0 +1,6 @@
+### Jan 17:       
+* First meeting for my project!       
+* Today: Finishing installing AutoDock, AutoDock Vina and ADT (plus XQuartz). Rearranged my folders on PC (i.e. Downloads) and google drive. Started to read AutoDock tutorial and organized the first-stage plan. Cheers!      
+* To do: Background knowledge about insecticides and pLGICs! And learn to use Endnote! !     
+
+### Jan 18: 
