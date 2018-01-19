@@ -10,4 +10,9 @@
    > Thoughts in mind:   
    > * For the introduction part in thesis:   
    >   1. Don't start from others' structure. Build your own structure and look into others' for any missing points.   
-   >   2. 
+   >   2. Start right away! Write then you read!    
+
+### Jan 19:    
+* Meeting:  
+   > * Ligand-isometrics      
+   > * Receptor-need to try several simulation frames          
