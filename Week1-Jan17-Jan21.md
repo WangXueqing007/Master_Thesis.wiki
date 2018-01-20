@@ -15,4 +15,7 @@
 ### Jan 19:    
 * Meeting:  
    > * Ligand-isometrics      
-   > * Receptor-need to try several simulation frames          
+   > * Receptor-need to try several simulation frames         
+
+### Jan 20:      
+* Communication (through either oral or writing) in science is super important!      
