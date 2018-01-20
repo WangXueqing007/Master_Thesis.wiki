@@ -19,3 +19,4 @@
 
 ### Jan 20:      
 * Communication (through either oral or writing) in science is super important!      
+* To do: Terminologies of compounds and functional groups!    
