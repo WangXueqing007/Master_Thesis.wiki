@@ -1,6 +1,10 @@
 ### Jan 17:       
 * First meeting for my project!       
-* Today: Finishing installing AutoDock, AutoDock Vina and ADT (plus XQuartz). Rearranged my folders on PC (i.e. Downloads) and google drive. Started to read AutoDock tutorial and organized the first-stage plan. Cheers!      
+* Today: Finishing installing AutoDock, AutoDock Vina and ADT (plus XQuartz). Rearranged my folders on PC (i.e. Downloads) and google drive. Started to read AutoDock tutorial and organized the first-stage plan. Cheers!   
+* According to Sarah:     
+    > * All the functions in AutoDock command line can be found in the user interface. so start from the user interface.    
+    > * AutoDock can calculate (predict) all the possible binding sites in the given receptor (protein) and these pockets can be visualized in ADT. ADT can also cluster these pockets (so they won't be shown in a mess). The usual way to do it is to download the file and visualize it in VMD instead.     
+    > * "High-throughput"?     
 * To do: Background knowledge about insecticides and pLGICs! And learn to use Endnote! !     
 > Problem: Spent a lot of time on the switching among directories! Can this be solved?   
 
