@@ -5,7 +5,7 @@
    > * Proceed to exercise 10 in the ADT tutorial.     
 ### Jan 28:      
 * Today:   
-*To-do list:     
+* To-do list:     
    > * GitHub diary editing: less priority. Focus more on actual work but keep track on repository wiki--as important!     
    > * Urgent: figure out how to adjust receptor trajectory--no matter in VMD or Chimera!   
    > * Urgent: Learn to use command line! (learn about the environmental variant--less urgent)    
