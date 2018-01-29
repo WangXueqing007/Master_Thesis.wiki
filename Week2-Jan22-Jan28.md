@@ -9,6 +9,7 @@
    > * If increasing the grid size by adding the space between points--will that work?   
 * Sarah's advice:   
    > * Adjust the trajectory of receptor instead.    
+   > * Leave the flexible residues part aside.    
 ### Jan 28:      
 * Today:   
 Learnt a bit about Chimera turn function, explored into BILD format.     
