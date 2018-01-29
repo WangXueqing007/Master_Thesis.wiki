@@ -11,6 +11,7 @@
    > * Adjust the trajectory of receptor instead.    
 ### Jan 28:      
 * Today:   
+Learnt a bit about Chimera turn function, explored into BILD format.     
 * To-do list:     
    > * GitHub diary editing: less priority. Focus more on actual work but keep track on repository wiki--as important!     
    > * Urgent: figure out how to adjust receptor trajectory--no matter in VMD or Chimera!   
