@@ -9,3 +9,11 @@
 * Will do: docking of PFL to 5MUO.    
 * More notes on notebook.      
 ### Jan 31:    
+* PFL-5MUO result: doesn't bind to the position in co-crystallization structure.        
+### Dec 2:          
+* GLIC Meeting:     
+   > * Sarah: Docking is perhaps better for checking the difference among different compounds than finding different binding positions of one compound?        
+   > * The contradictory results: could be that PFL and lindane are not very specific bound in GLIC? PFL rather binds in the subunits?     
+   > * To do: build up the statistics; look into fipronil?        
+   > * Fipronil: on one hand more specific binding; on the other hand limited (?)     
+   > * Clustering?     
