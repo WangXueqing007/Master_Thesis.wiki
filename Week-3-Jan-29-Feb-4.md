@@ -17,6 +17,11 @@
    > * To do: build up the statistics; look into fipronil?        
    > * Fipronil: on one hand more specific binding; on the other hand limited (?)     
    > * Clustering?     
+* What I did today:    
+   > * Two meetings.    
+   > * Tried VMD VolMap Tool--> choose "pdb" as input file type.      
+   > * Read a bit into the third tutorial.      
+   > * Figured out the clustering.sh script, tried to download GROMACS...        
 * To-do list!   
    > * Linux basic--shell script...    
    > * Figuring out a good way to present the docking results: Ideally, by next Friday, docking results of PFL, lindane, fipronil, to two structures (perhaps 20x20?).    
