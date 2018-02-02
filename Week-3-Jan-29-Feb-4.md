@@ -20,5 +20,6 @@
 * To-do list!   
    > * Linux basic--shell script...    
    > * Figuring out a good way to present the docking results: Ideally, by next Friday, docking results of PFL, lindane, fipronil, to two structures (perhaps 20x20?).    
+   > * Install GROMACS, install GROMACS, install GROMACS !!!      
    > * Intro writing?     
    > * By the end of today, finish the 30-min Linux guide!   
