@@ -17,3 +17,8 @@
    > * To do: build up the statistics; look into fipronil?        
    > * Fipronil: on one hand more specific binding; on the other hand limited (?)     
    > * Clustering?     
+* To-do list!   
+   > * Linux basic--shell script...    
+   > * Figuring out a good way to present the docking results: Ideally, by next Friday, docking results of PFL, lindane, fipronil, to two structures (perhaps 20x20?).    
+   > * Intro writing?     
+   > * By the end of today, finish the 30-min Linux guide!   
