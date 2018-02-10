@@ -11,3 +11,4 @@
 > * Solve the existed technical problems (reported in google drive study notes)        
 > * A good arrangement of folders (Macbook, hard drive & remote) is needed! ! ! (Now a bit messy and confusing)       
 > * Which insecticides to focus on?        
+> * Interactions--what aspects to look at?    
