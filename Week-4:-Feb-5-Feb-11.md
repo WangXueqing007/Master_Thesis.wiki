@@ -8,4 +8,8 @@
 * To do:
 > * A brief wrap-up is favorable?    
 > * Need to figure out why the bash line script works weird...    
-> * What is next? 
+> * What is next?          
+### Feb 05:     
+* Good insights from group meetings up till now:   
+   > * Do replicates (repeated experiments).              
+   > * Use controls to make your results trustable.   
